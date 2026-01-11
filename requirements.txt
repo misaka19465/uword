@@ -1,0 +1,4 @@
+paddleocr
+paddlepaddle
+opencv-python
+openai

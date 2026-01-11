@@ -1,0 +1,6 @@
+paddleocr
+paddlepaddle
+opencv-python
+openai
+pywin32
+Pillow
